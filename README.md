@@ -4,7 +4,7 @@
 
 Paddock20 built an online booking system and client portal for a Nashville photography business: Empower Photographs takes a session booking with a retainer online and plans shoots with a weather center and a shoot map.
 
-<p align="center"><img src="assets/badges/online-booking.svg" alt="Online booking" height="28"> <img src="assets/badges/weather-center.svg" alt="Weather center" height="28"> <img src="assets/badges/shoot-map.svg" alt="Shoot map" height="28"> <img src="assets/badges/client-portal.svg" alt="Client portal" height="28"></p>
+<p align="center"><img src="assets/badges/online-booking.svg" alt="Online booking" height="32"> <img src="assets/badges/weather-center.svg" alt="Weather center" height="32"> <img src="assets/badges/shoot-map.svg" alt="Shoot map" height="32"> <img src="assets/badges/client-portal.svg" alt="Client portal" height="32"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
 
