@@ -2,7 +2,7 @@
 
 <h3 align="center">Online booking, a weather center and a client portal for a Nashville photography business.</h3>
 
-Paddock20 built an online booking system and client portal for a Nashville photography business: Empower Photographs takes a session booking with a retainer online and plans shoots with a weather center and a shoot map.
+A photography website with online booking for a Nashville studio: clients book a session and pay the retainer online, and the studio plans shoots with a weather center and a shoot map.
 
 <p align="center"><img src="assets/badges/online-booking.svg" alt="Online booking" height="32"> <img src="assets/badges/weather-center.svg" alt="Weather center" height="32"> <img src="assets/badges/shoot-map.svg" alt="Shoot map" height="32"> <img src="assets/badges/client-portal.svg" alt="Client portal" height="32"></p>
 
@@ -64,7 +64,7 @@ Paddock20 built an online booking system and client portal for a Nashville photo
 
 <p align="center"><img src="assets/built-with.png" alt="Built with: Progressive web app, Online booking with deposit, Weather forecast data, Interactive map, Client portal, Email notifications" width="100%"></p>
 
-Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com). See [website development services](https://paddock20.com/website-development).
 
 ---
 
